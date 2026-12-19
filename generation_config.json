@@ -1,0 +1,8 @@
+{
+    "model": "Simple RNN",
+    "vocab_size": 5000,
+    "seq_length": 20,
+    "temperature": 0.9,
+    "top_k": 50,
+    "repetition_penalty": 1.2
+}
